@@ -1,10 +1,35 @@
 # Documentation for socket.io
 
 ## Client to server
-`'votes_changed'`: returns a `voteDeltas` **object**, e.g.
+`votes_changed`: returns a `voteDeltas` **object**, e.g.
 ```json
 {
   "movie_id_1": 1,
-  "movie_id_2": 3
+  "movie_id_2": 3,
+  "movie_id_3": -1,
 }
+```
+
+## Server to client
+`setup`: returns a `movies` **array**, e.g.
+```json
+[
+  {
+    name: "movie_name_1",
+    votes: {
+      "user_id_2": 3,
+      "user_id_1": 1
+    }
+  },
+  {
+    name: "movie_name_2",
+    votes: {
+      "user_id_3": -1
+    }
+  },
+  {
+    name: "movie_name_3",
+    votes: {}
+  }
+]
 ```
