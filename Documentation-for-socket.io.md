@@ -34,8 +34,8 @@
     "id": "movie_id_3",
     "name": "movie_name_3",
     "votes": {}
-  }
-]
+  }]
+}
 ```
 
 `votes_changed`: sends a `newVotes` **object**, e.g.
