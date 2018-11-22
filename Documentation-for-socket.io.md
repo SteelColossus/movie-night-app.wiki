@@ -23,7 +23,7 @@
   {
     "name": "movie_name_2",
     "votes": {
-      "user_id_3": -1
+      "user_id_3": 2
     }
   },
   {
@@ -41,7 +41,7 @@
     "user_id_1": 1
   },
   "movie_id_2": {
-    "user_id_3": -1
+    "user_id_3": 2
   },
   "movie_id_3": {}
 }
