@@ -1,5 +1,5 @@
 ## Client to server
-`votes_changed`: returns a `voteDeltas` **object**, e.g.
+`votes_changed`: sends a `voteDeltas` **object**, e.g.
 ```json
 {
   "movie_id_1": 1,
@@ -10,7 +10,7 @@
 `voteDeltas` contains the votes for all of the movies that the **client user has just voted for** as part of this vote.
 
 ## Server to client
-`setup`: returns a `movies` **array**, e.g.
+`setup`: sends a `movies` **array**, e.g.
 ```json
 [
   {
@@ -33,7 +33,7 @@
 ]
 ```
 
-`votes_changed`: returns a `newVotes` **object**, e.g.
+`votes_changed`: sends a `newVotes` **object**, e.g.
 ```json
 {
   "movie_id_1": {
