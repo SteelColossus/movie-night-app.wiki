@@ -14,26 +14,28 @@
 ```json
 {
   "votingSystem": "multi-vote",
-  "movies": [{
-    "id": "movie_id_1",
-    "name": "movie_name_1",
-    "votes": {
-      "user_id_2": 3,
-      "user_id_1": 1
+  "movies": [
+    {
+      "id": "movie_id_1",
+      "name": "movie_name_1",
+      "votes": {
+        "user_id_2": 3,
+        "user_id_1": 1
+      }
+    },
+    {
+      "id": "movie_id_2",
+      "name": "movie_name_2",
+      "votes": {
+        "user_id_3": 2
+      }
+    },
+    {
+      "id": "movie_id_3",
+      "name": "movie_name_3",
+      "votes": {}
     }
-  },
-  {
-    "id": "movie_id_2",
-    "name": "movie_name_2",
-    "votes": {
-      "user_id_3": 2
-    }
-  },
-  {
-    "id": "movie_id_3",
-    "name": "movie_name_3",
-    "votes": {}
-  }]
+  ]
 }
 ```
 
