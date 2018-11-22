@@ -1,5 +1,3 @@
-# Documentation for socket.io
-
 ## Client to server
 `votes_changed`: returns a `voteDeltas` **object**, e.g.
 ```json
@@ -15,21 +13,21 @@
 ```json
 [
   {
-    name: "movie_name_1",
-    votes: {
+    "name": "movie_name_1",
+    "votes": {
       "user_id_2": 3,
       "user_id_1": 1
     }
   },
   {
-    name: "movie_name_2",
-    votes: {
+    "name": "movie_name_2",
+    "votes": {
       "user_id_3": -1
     }
   },
   {
-    name: "movie_name_3",
-    votes: {}
+    "name": "movie_name_3",
+    "votes": {}
   }
 ]
 ```
