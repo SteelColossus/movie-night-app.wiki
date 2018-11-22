@@ -10,10 +10,13 @@
 `voteDeltas` contains the votes for all of the movies that the **client user has just voted for** as part of this vote.
 
 ## Server to client
-`setup`: sends a `movies` **array**, e.g.
+`setup`: sends a `nightInfo` **object**, e.g.
 ```json
-[
+{
+  "votingSystem": "multi-vote",
+  "movies": [
   {
+    "id": "movie_id_1",
     "name": "movie_name_1",
     "votes": {
       "user_id_2": 3,
@@ -21,12 +24,14 @@
     }
   },
   {
+    "id": "movie_id_2",
     "name": "movie_name_2",
     "votes": {
       "user_id_3": 2
     }
   },
   {
+    "id": "movie_id_3",
     "name": "movie_name_3",
     "votes": {}
   }
