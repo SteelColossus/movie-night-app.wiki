@@ -32,3 +32,18 @@
   }
 ]
 ```
+
+`votes_changed`: returns a `newVotes` **object**, e.g.
+```json
+{
+  "movie_id_1": {
+    "user_id_2": 3,
+    "user_id_1": 1
+  },
+  "movie_id_2": {
+    "user_id_3": -1
+  },
+  "movie_id_3": {}
+}
+```
+`newVotes` contains the votes for **all** of the movies for **all** users.
