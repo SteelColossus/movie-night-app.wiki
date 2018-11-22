@@ -7,7 +7,7 @@
   "movie_id_3": -1,
 }
 ```
-`voteDeltas` contains the votes for all of the movies that have **changed** with that user's vote.
+`voteDeltas` contains the votes for all of the movies that the **client user** has voted for.
 
 ## Server to client
 `setup`: returns a `movies` **array**, e.g.
