@@ -14,8 +14,7 @@
 ```json
 {
   "votingSystem": "multi-vote",
-  "movies": [
-  {
+  "movies": [{
     "id": "movie_id_1",
     "name": "movie_name_1",
     "votes": {
