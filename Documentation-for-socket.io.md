@@ -1,4 +1,19 @@
 ## Client to server
+`setup_details`: sends a `setupDetails` **object**, e.g.
+```json
+{
+  "name": "Our Movie Night",
+  "votingSystem": "multi-vote"
+}
+```
+
+`join_movie_night`: sends a `roomName` **string**, e.g. `"Our Movie Night"`
+
+`movie_search`: sends a `suggestion` **string**, e.g. `"Harry Potter"`
+
+`movie_chosen`: sends a `movieId` **string**, e.g. `"tt0241527"`  
+Note this ID is currently directly from IMDB via the OMDB API.
+
 `votes_changed`: sends a `voteDeltas` **object**, e.g.
 ```json
 {
@@ -13,6 +28,7 @@
 `setup`: sends a `nightInfo` **object**, e.g.
 ```json
 {
+  "name": "Our Movie Night",
   "votingSystem": "multi-vote",
   "movies": [
     {
@@ -36,6 +52,22 @@
       "votes": {}
     }
   ]
+}
+```
+
+`join_movie_night`: sends a `roomName` **string**, e.g. `"Our Movie Night"`
+
+`movie_search`: sends a `movieResults` **object**, e.g.
+```json
+{
+  TODO
+}
+```
+
+`new_movie`: sends a `movie` **object**, e.g.
+```json
+{
+  TODO
 }
 ```
 
