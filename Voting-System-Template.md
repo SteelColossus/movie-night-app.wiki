@@ -47,4 +47,4 @@ Each user can vote only once across all options
 Each user can veto an option, this should be paired with another voting style.
 
 ### Point Allocation
-Each user gets 10 points they can split across all movies and rate them``
+Each user gets 10 points they can split across all movies and rate them
