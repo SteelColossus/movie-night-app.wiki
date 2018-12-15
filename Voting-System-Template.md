@@ -39,7 +39,7 @@ function twoSelect(){
     votingSystem.suggestionStyle = "singleSelect";
 }
 ```
-The screen redirects to allow another choice and then treats the voting as if it were single select
+The screen redirects to allow another choice and then treats the voting system as if it were single select
 
 ## Voting Styles
 ### Multi Choice
