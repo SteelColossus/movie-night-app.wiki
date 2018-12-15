@@ -15,6 +15,11 @@ The voting system should have a:
 * Suggestion Style- This is the style of suggesting you will be using in the movie night
 * Voting Style- This is the style of voting you will be using in the movie night, this takes an array of values in order that you want them to occur
 
+Example:
+```
+new votingMethod("Multi Vote","twoSelect",["multiChoice"]);
+```
+
 ## Suggestion Styles
 ### Single Select
 Each user can pick one movie to suggest- IMPLEMENTED
